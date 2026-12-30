@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Muscu perso</title>
+  <meta name="description" content="Le suivi de musculation de Mao et Jade : programmes, séances et progression, même sans réseau." />
+  <meta name="robots" content="noindex" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <meta name="theme-color" content="#0d0d0a" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Muscu" />
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
+  <link rel="icon" type="image/svg+xml" href="icons/icon.svg" />
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+</head>
+<body>
+  <div class="glow" aria-hidden="true"></div>
+  <div id="demo-bar" class="demo-bar" hidden><span>Données d’exemple</span><button type="button" data-action="quitDemo">Quitter</button></div>
+  <main id="view"></main>
+  <a id="live-bar" class="live-bar" href="#/seance" hidden></a>
+  <nav id="nav" class="nav" aria-label="Navigation principale"></nav>
+  <div id="toasts" class="toasts" role="status"></div>
+  <noscript>Muscu perso a besoin de JavaScript pour fonctionner.</noscript>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
